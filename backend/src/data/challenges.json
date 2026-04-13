@@ -1,0 +1,62 @@
+[
+  {
+    "id": "challenge-1",
+    "title": "Le Pont Glissant",
+    "description": "Traverser le pont en tenant une corde sans toucher le sol.",
+    "difficulty": "easy",
+    "reward": {
+      "treasures": 1,
+      "cards": 0
+    }
+  },
+  {
+    "id": "challenge-2",
+    "title": "Le Code du Capitaine",
+    "description": "Resoudre une enigme en moins de 2 minutes.",
+    "difficulty": "medium",
+    "reward": {
+      "treasures": 1,
+      "cards": 1
+    }
+  },
+  {
+    "id": "challenge-3",
+    "title": "La Vigie Silencieuse",
+    "description": "Un joueur mime une ile et son equipe doit la deviner.",
+    "difficulty": "easy",
+    "reward": {
+      "treasures": 0,
+      "cards": 1
+    }
+  },
+  {
+    "id": "challenge-4",
+    "title": "Le Duel des Capitaines",
+    "description": "Deux equipes s'affrontent en quiz pirate.",
+    "difficulty": "hard",
+    "reward": {
+      "treasures": 2,
+      "cards": 0
+    }
+  },
+  {
+    "id": "challenge-5",
+    "title": "Le Signal des Sirenes",
+    "description": "Reproduire une sequence sonore avec precision.",
+    "difficulty": "medium",
+    "reward": {
+      "treasures": 1,
+      "cards": 0
+    }
+  },
+  {
+    "id": "challenge-6",
+    "title": "Le Tresor Enterre",
+    "description": "Suivre des indices pour trouver un coffre cache.",
+    "difficulty": "hard",
+    "reward": {
+      "treasures": 2,
+      "cards": 1
+    }
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "island-1",
+    "title": "Le Brouillard des Coraux",
+    "description": "La vigie repere deux routes dangereuses.",
+    "optionA": {
+      "label": "Passer par les coraux",
+      "effects": {
+        "treasures": 1,
+        "cards": 0,
+        "risk": "medium"
+      }
+    },
+    "optionB": {
+      "label": "Contourner par le large",
+      "effects": {
+        "treasures": 0,
+        "cards": 1,
+        "risk": "low"
+      }
+    }
+  },
+  {
+    "id": "island-2",
+    "title": "Le Fort Oublie",
+    "description": "Un fort abandonne pourrait cacher une reserve.",
+    "optionA": {
+      "label": "Explorer le fort",
+      "effects": {
+        "treasures": 2,
+        "cards": 0,
+        "risk": "high"
+      }
+    },
+    "optionB": {
+      "label": "Rester en mer",
+      "effects": {
+        "treasures": 0,
+        "cards": 1,
+        "risk": "low"
+      }
+    }
+  },
+  {
+    "id": "island-3",
+    "title": "Le Marche des Iles",
+    "description": "Des marchands proposent un echange rapide.",
+    "optionA": {
+      "label": "Troquer des cartes",
+      "effects": {
+        "treasures": 1,
+        "cards": -1,
+        "risk": "low"
+      }
+    },
+    "optionB": {
+      "label": "Conserver toutes les cartes",
+      "effects": {
+        "treasures": 0,
+        "cards": 0,
+        "risk": "none"
+      }
+    }
+  }
+]

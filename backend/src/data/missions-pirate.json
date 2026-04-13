@@ -1,0 +1,92 @@
+[
+  {
+    "id": "mission_rituel_ancien",
+    "type": "primary",
+    "title": "Le Rituel Ancien",
+    "description": "Posséder 3 artefacts différents en même temps. Les artefacts sont uniques et les échanges, vols ou négociations sont autorisés.",
+    "objective": {
+      "type": "collect_unique_items",
+      "requiredItems": ["artefact_ancien", "artefact_lunaire", "artefact_tidal"]
+    },
+    "failureConditions": {
+      "maxLostItems": 2
+    },
+    "reward": {
+      "treasures": 5,
+      "unlock": "rituel_ancien_reussi"
+    },
+    "crossTeamInteractions": {
+      "allowTrade": true,
+      "allowSteal": true,
+      "allowNegotiation": true,
+      "description": "Les artefacts étant uniques, les interactions avec les autres équipes sont indispensables."
+    }
+  },
+  {
+    "id": "mission_maitres_carte",
+    "type": "primary",
+    "title": "Maîtres de la Carte",
+    "description": "Être du côté gagnant de 4 votes d'île pour prouver votre talent de persuasion et de stratégie.",
+    "objective": {
+      "type": "win_votes",
+      "voteWinsRequired": 4
+    },
+    "failureConditions": {
+      "turnLimit": 8
+    },
+    "reward": {
+      "treasures": 5,
+      "unlock": "maitres_de_la_carte"
+    },
+    "crossTeamInteractions": {
+      "allowNegotiation": true,
+      "allowAlliance": true,
+      "description": "Favorise le bluff, la discussion IRL et les alliances pour influencer les votes."
+    }
+  },
+  {
+    "id": "mission_fortune_maudite",
+    "type": "primary",
+    "title": "La Fortune Maudite",
+    "description": "Accumuler 6 trésors maudits. Ces trésors offrent des avantages, mais aussi des malus.",
+    "objective": {
+      "type": "accumulate_cursed_treasures",
+      "treasuresRequired": 6
+    },
+    "failureConditions": {
+      "turnLimit": 8
+    },
+    "reward": {
+      "treasures": 5,
+      "unlock": "fortune_maudite_dominee"
+    },
+    "crossTeamInteractions": {
+      "allowTrade": true,
+      "allowSteal": true,
+      "description": "Les trésors maudits peuvent circuler entre équipes via échanges et coups risqués."
+    }
+  },
+  {
+    "id": "mission_tisseurs_influence",
+    "type": "primary",
+    "title": "Les Tisseurs d'Influence",
+    "description": "Obtenir 4 points d'influence via des échanges validés, de l'aide à une équipe, des événements silencieux ou la possession temporaire d'un artefact.",
+    "objective": {
+      "type": "accumulate_influence",
+      "influenceRequired": 4
+    },
+    "failureConditions": {
+      "turnLimit": 8
+    },
+    "reward": {
+      "treasures": 5,
+      "unlock": "reseau_influence"
+    },
+    "crossTeamInteractions": {
+      "allowTrade": true,
+      "allowAlliance": true,
+      "allowInformationShare": true,
+      "description": "Mission centrée sur les interactions sociales et les validations de l'animateur."
+    }
+  }
+]

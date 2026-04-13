@@ -1,0 +1,291 @@
+[
+  {
+    "id": "event_merchant_trade",
+    "context": "island",
+    "biome": ["jungle", "lagon", "marais"],
+    "title": "Le Marchand Mystérieux",
+    "narrative": "Vous rencontrez un marchand mystérieux qui transporte de nombreux objets étranges.",
+    "choices": [
+      {
+        "id": "accept_trade",
+        "label": "Échanger 2 pièces d'or contre une fiole magique",
+        "effects": {
+          "addItem": "magic_vial",
+          "removeGold": 2
+        }
+      },
+      {
+        "id": "refuse_trade",
+        "label": "Refuser poliment",
+        "effects": {}
+      },
+      {
+        "id": "threaten_merchant",
+        "label": "Menacer le marchand (risqué)",
+        "chance": 0.5,
+        "successEffects": {
+          "addItem": "magic_vial"
+        },
+        "failureEffects": {
+          "removeGold": 1,
+          "incrementFailure": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "event_giant_encounter",
+    "context": "island",
+    "biome": ["jungle", "volcanique"],
+    "title": "Le Géant Gardien",
+    "narrative": "Un géant surgit devant vous et bloque votre passage.",
+    "choices": [
+      {
+        "id": "fight_giant",
+        "label": "Combattre le géant",
+        "chance": 0.6,
+        "successEffects": {
+          "addItem": "giant_eye",
+          "addGold": 3
+        },
+        "failureEffects": {
+          "removeRandomMissionItem": true,
+          "incrementFailure": 1
+        }
+      },
+      {
+        "id": "flee",
+        "label": "Fuir discrètement",
+        "effects": {}
+      },
+      {
+        "id": "offer_gift",
+        "label": "Offrir un présent au géant",
+        "effects": {
+          "addItem": "giant_ally",
+          "removeGold": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "event_mystic_forest",
+    "context": "island",
+    "biome": ["jungle", "marais"],
+    "title": "La Forêt Magique",
+    "narrative": "Une forêt étrange dégage une énergie magique puissante.",
+    "choices": [
+      {
+        "id": "explore_forest",
+        "label": "Explorer la forêt",
+        "chance": 0.7,
+        "successEffects": {
+          "addItem": "mystic_essence"
+        },
+        "failureEffects": {
+          "loseTurn": true
+        }
+      },
+      {
+        "id": "avoid_forest",
+        "label": "Éviter la forêt",
+        "effects": {}
+      },
+      {
+        "id": "meditate",
+        "label": "Méditer pour capter l'énergie",
+        "effects": {
+          "addItem": "mystic_essence",
+          "addPower": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "event_enemy_encounter",
+    "context": "island",
+    "biome": "all",
+    "title": "Rencontre Hostile",
+    "narrative": "Vous tombez sur une équipe ennemie qui semble aussi chercher des trésors.",
+    "choices": [
+      {
+        "id": "propose_alliance",
+        "label": "Proposer une alliance temporaire",
+        "effects": {
+          "createAlliance": true
+        }
+      },
+      {
+        "id": "steal_information",
+        "label": "Tenter de leur voler des informations (risqué)",
+        "chance": 0.5,
+        "successEffects": {
+          "unlockProgress": "ancient_knowledge",
+          "addGold": 2
+        },
+        "failureEffects": {
+          "triggerConflict": true,
+          "removeGold": 1
+        }
+      },
+      {
+        "id": "negotiate",
+        "label": "Négocier pacifiquement",
+        "effects": {
+          "shareInformation": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "event_ancient_temple",
+    "context": "island",
+    "biome": ["jungle", "marais", "volcanique"],
+    "title": "Le Temple Ancien",
+    "narrative": "Un temple ancien contient des écrits parlant du chef pirate et de sa malédiction.",
+    "choices": [
+      {
+        "id": "study_scrolls",
+        "label": "Étudier les parchemins",
+        "chance": 0.8,
+        "successEffects": {
+          "unlockProgress": "ancient_knowledge",
+          "addPower": 2
+        },
+        "failureEffects": {
+          "loseTurn": true
+        }
+      },
+      {
+        "id": "destroy_temple",
+        "label": "Détruire le temple pour empêcher les autres équipes d'y accéder",
+        "effects": {
+          "lockEventForOthers": true,
+          "addInfamy": 1
+        }
+      },
+      {
+        "id": "sacred_ritual",
+        "label": "Accomplir un rituel ancien",
+        "chance": 0.6,
+        "successEffects": {
+          "unlockProgress": "ancient_knowledge",
+          "addItem": "temple_blessing"
+        },
+        "failureEffects": {
+          "triggerCurse": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "event_power_artifact",
+    "context": "island",
+    "biome": "all",
+    "title": "L'Arme Ancienne",
+    "narrative": "Une arme ancienne capable d'affaiblir le chef pirate repose ici.",
+    "choices": [
+      {
+        "id": "claim_artifact",
+        "label": "Prendre l'arme",
+        "effects": {
+          "unlockProgress": "power_artifact",
+          "addItem": "power_artifact"
+        }
+      },
+      {
+        "id": "hide_artifact",
+        "label": "Cacher l'arme pour retarder les autres équipes",
+        "effects": {
+          "artifactHidden": true,
+          "blockEventForOthers": true
+        }
+      },
+      {
+        "id": "share_artifact",
+        "label": "Partager l'arme avec une autre équipe",
+        "effects": {
+          "createAlliance": true,
+          "unlockProgress": "power_artifact"
+        }
+      }
+    ]
+  },
+  {
+    "id": "event_treasure_chest",
+    "context": "island",
+    "biome": "all",
+    "title": "Le Coffre au Trésor",
+    "narrative": "Un coffre rempli de pièces d'or brille sous le soleil.",
+    "choices": [
+      {
+        "id": "take_all",
+        "label": "Prendre tout le trésor",
+        "effects": {
+          "addGold": 10
+        }
+      },
+      {
+        "id": "share_treasure",
+        "label": "Partager équitablement avec les autres équipes",
+        "effects": {
+          "createAlliance": true,
+          "addGold": 5
+        }
+      },
+      {
+        "id": "cursed_treasure",
+        "label": "Prendre le trésor maudit (risqué)",
+        "chance": 0.4,
+        "successEffects": {
+          "addGold": 15
+        },
+        "failureEffects": {
+          "triggerCurse": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "event_final_confrontation",
+    "context": "sea",
+    "biome": "all",
+    "title": "La Confrontation Finale",
+    "narrative": "Le chef pirate déchu vous intercepte en pleine mer.",
+    "choices": [
+      {
+        "id": "attack_chief",
+        "label": "L'attaquer de front",
+        "chance": 0.6,
+        "requirements": ["power_artifact"],
+        "successEffects": {
+          "completeMission": true,
+          "addGold": 5
+        },
+        "failureEffects": {
+          "incrementFailure": 1,
+          "removeGold": 2
+        }
+      },
+      {
+        "id": "betray_alliance",
+        "label": "Trahir une alliance pour détourner son attention",
+        "requirements": ["alliance"],
+        "effects": {
+          "breakAlliance": true,
+          "completeMission": true,
+          "addInfamy": 2
+        }
+      },
+      {
+        "id": "negotiate",
+        "label": "Négocier avec le chef pirate",
+        "requirements": ["ancient_knowledge"],
+        "effects": {
+          "completeMission": true,
+          "createAlliance": true
+        }
+      }
+    ]
+  }
+]

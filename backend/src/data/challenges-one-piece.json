@@ -1,0 +1,62 @@
+[
+  {
+    "id": "op-challenge-1",
+    "title": "Le Haki du Regard",
+    "description": "Un joueur fixe un adversaire pendant 10 secondes sans rire ni détourner les yeux.",
+    "difficulty": "easy",
+    "reward": {
+      "treasures": 1,
+      "cards": 0
+    }
+  },
+  {
+    "id": "op-challenge-2",
+    "title": "Buster Call Express",
+    "description": "Votre equipe doit aligner 5 actions en chaine en moins de 45 secondes (mimer, sauter, tourner, saluer, crier).",
+    "difficulty": "medium",
+    "reward": {
+      "treasures": 1,
+      "cards": 1
+    }
+  },
+  {
+    "id": "op-challenge-3",
+    "title": "Log Pose Perdu",
+    "description": "Resoudre une enigme de navigation One Piece en moins de 2 minutes.",
+    "difficulty": "medium",
+    "reward": {
+      "treasures": 1,
+      "cards": 0
+    }
+  },
+  {
+    "id": "op-challenge-4",
+    "title": "Duel des Equipages",
+    "description": "Deux equipes s'affrontent sur 6 questions One Piece. Il faut au moins 4 bonnes reponses pour gagner.",
+    "difficulty": "hard",
+    "reward": {
+      "treasures": 2,
+      "cards": 0
+    }
+  },
+  {
+    "id": "op-challenge-5",
+    "title": "Fruit du Demon Mime",
+    "description": "Un joueur mime un pouvoir de Fruit du Demon, son equipe a 30 secondes pour trouver lequel.",
+    "difficulty": "easy",
+    "reward": {
+      "treasures": 0,
+      "cards": 1
+    }
+  },
+  {
+    "id": "op-challenge-6",
+    "title": "Assaut sur Enies Lobby",
+    "description": "Votre equipe doit transporter un objet d'un point A a un point B sans les mains, en relais.",
+    "difficulty": "hard",
+    "reward": {
+      "treasures": 2,
+      "cards": 1
+    }
+  }
+]

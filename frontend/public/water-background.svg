@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" fill="none">
+  <defs>
+    <linearGradient id="seaBase" x1="960" y1="0" x2="960" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9fe2ff"/>
+      <stop offset="0.42" stop-color="#67c9f2"/>
+      <stop offset="1" stop-color="#45b1e3"/>
+    </linearGradient>
+    <radialGradient id="shineTop" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 120) rotate(90) scale(420 920)">
+      <stop stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aquaSpot" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 720) rotate(90) scale(280 520)">
+      <stop stop-color="#c9f4ff" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#c9f4ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#seaBase)"/>
+  <rect width="1920" height="1080" fill="url(#shineTop)"/>
+  <rect width="1920" height="1080" fill="url(#aquaSpot)"/>
+
+  <g opacity="0.33">
+    <path d="M0 210 C260 160 480 258 740 215 C1020 170 1220 260 1480 215 C1660 185 1800 214 1920 205 L1920 305 L0 305 Z" fill="#bdefff"/>
+    <path d="M0 440 C220 390 420 486 660 442 C900 398 1130 488 1380 446 C1600 410 1760 458 1920 438 L1920 538 L0 538 Z" fill="#a7e6fb"/>
+    <path d="M0 690 C280 638 500 742 760 697 C1020 652 1260 738 1520 696 C1700 666 1820 706 1920 688 L1920 792 L0 792 Z" fill="#93ddf8"/>
+    <path d="M0 905 C220 862 460 950 700 915 C940 880 1180 956 1440 918 C1620 891 1780 925 1920 907 L1920 1080 L0 1080 Z" fill="#7fd1f2"/>
+  </g>
+
+  <g opacity="0.17">
+    <ellipse cx="300" cy="170" rx="250" ry="70" fill="#ffffff"/>
+    <ellipse cx="1500" cy="270" rx="290" ry="76" fill="#ffffff"/>
+    <ellipse cx="1030" cy="585" rx="360" ry="84" fill="#d5f8ff"/>
+    <ellipse cx="420" cy="860" rx="260" ry="74" fill="#dffbff"/>
+  </g>
+</svg>

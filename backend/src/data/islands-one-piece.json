@@ -1,0 +1,44 @@
+[
+  {
+    "id": "island-skull",
+    "name": "Marineford",
+    "biome": "rocheuse",
+    "dangerLevel": 3,
+    "description": "Le quartier général de la Marine, théâtre de batailles légendaires."
+  },
+  {
+    "id": "island-turtle",
+    "name": "Water 7",
+    "biome": "plage",
+    "dangerLevel": 1,
+    "description": "La cité des charpentiers navals où les équipages viennent réparer leurs navires."
+  },
+  {
+    "id": "island-fog",
+    "name": "Drum",
+    "biome": "marais",
+    "dangerLevel": 2,
+    "description": "Une île froide et montagneuse connue pour ses médecins d’exception."
+  },
+  {
+    "id": "island-ember",
+    "name": "Wano",
+    "biome": "volcanique",
+    "dangerLevel": 4,
+    "description": "Le pays des samouraïs, isolé et redoutable, où chaque pas peut être décisif."
+  },
+  {
+    "id": "island-whale",
+    "name": "Foosha",
+    "biome": "lagon",
+    "dangerLevel": 2,
+    "description": "Le village côtier paisible d’où commencent les rêves d’aventure."
+  },
+  {
+    "id": "island-crown",
+    "name": "Skypiea",
+    "biome": "jungle",
+    "dangerLevel": 5,
+    "description": "L’île céleste au-dessus des nuages, riche en mystères et en légendes."
+  }
+]

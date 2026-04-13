@@ -1,0 +1,44 @@
+[
+  {
+    "id": "island-skull",
+    "name": "Ile du Crane",
+    "biome": "rocheuse",
+    "dangerLevel": 3,
+    "description": "Des falaises noires encerclent une crique etroite."
+  },
+  {
+    "id": "island-turtle",
+    "name": "Ile Tortue",
+    "biome": "plage",
+    "dangerLevel": 1,
+    "description": "Une grande plage calme, ideale pour reparer le navire."
+  },
+  {
+    "id": "island-fog",
+    "name": "Ile des Brumes",
+    "biome": "marais",
+    "dangerLevel": 2,
+    "description": "Le brouillard dense cache des passages secrets."
+  },
+  {
+    "id": "island-ember",
+    "name": "Ile des Cendres",
+    "biome": "volcanique",
+    "dangerLevel": 4,
+    "description": "Des fumerolles sortent de la montagne centrale."
+  },
+  {
+    "id": "island-whale",
+    "name": "Ile de la Baleine",
+    "biome": "lagon",
+    "dangerLevel": 2,
+    "description": "Des recifs forment un lagon clair rempli de poissons."
+  },
+  {
+    "id": "island-crown",
+    "name": "Ile de la Couronne",
+    "biome": "jungle",
+    "dangerLevel": 5,
+    "description": "Au coeur de la jungle se trouve un temple ancien."
+  }
+]
